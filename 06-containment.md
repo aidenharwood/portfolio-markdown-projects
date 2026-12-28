@@ -5,6 +5,7 @@ date: 11-07-2026
 slug: containment
 excerpt: A server-authoritative browser MMO set inside a containment facility, rendered entirely from procedural voxels with Three.js
 tags: [TypeScript, Three.js, Node.js, WebSocket, SQLite, Kubernetes]
+image: /images/projects/containment.webp
 github: https://github.com/aidenharwood/portfolio-node-containment
 demo: https://containment.aidenharwood.uk
 featured: true
