@@ -1,11 +1,8 @@
 ---
 title: Cilium CNI with Hubble UI
----
-title: Cilium CNI with Hubble UI
 description: High-performance Kubernetes networking with Cilium CNI and observability through Hubble's intuitive web interface for traffic monitoring and security insights.
 date: 2024-01-15
 tags: [cilium, cni, kubernetes, networking, observability, ebpf]
-image: /images/projects/hubble.png
 demo: https://hubble.aidenharwood.uk
 status: completed
 ---

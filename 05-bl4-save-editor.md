@@ -9,7 +9,7 @@ image: /images/projects/bl4-save-editor.png
 demo: https://aidenharwood.uk/bl4-save-editor
 featured: true
 ---
-<Callout content="Based on work by [@glacierpiece](https://github.com/glacierpiece)">
+<Callout content="Based on work by [@glacierpiece](https://github.com/glacierpiece)" />
 
 ## Features
 - Decrypts a BL4 savegame and/or profile (individual file, or folder) to YAML
